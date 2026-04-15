@@ -1,0 +1,167 @@
+.detail {
+    font-size: 3.2vw;
+    line-height: 4.8vw;
+    display: flex;
+    flex-direction: column;
+    overflow-y: hidden;
+    width: 100%;
+    height: 100%;
+
+    nav {
+        padding-left: 3.2vw;
+        padding-right: 3.2vw;
+        color: #fff;
+        --tw-shadow: 0 .8vw 1.2vw -1px rgb(0 0 0 / .1), 0 .4vw .8vw -.4vw rgb(0 0 0 / .1);
+        --tw-shadow-colored: 0 .8vw 1.2vw -1px var(--tw-shadow-color), 0 .4vw .8vw -.4vw var(--tw-shadow-color);
+        box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+        background-color: var(--header-bg-color);
+        justify-content: space-between;
+        align-items: center;
+        height: 12.8vw;
+        display: flex;
+
+        .left,
+        .right {
+            width: 30%;
+        }
+
+        .left {
+            font-size: 7.2vw;
+
+
+            span {
+                display: inline-block;
+                width: 1em;
+                height: 1em;
+                background: #fff;
+                mask-image: url('@/assets/images/left.svg');
+                mask-size: 100% 100%;
+                mask-repeat: no-repeat;
+
+            }
+        }
+
+        .center {
+            flex: 1;
+            font-weight: 700;
+            font-size: 4.8vw;
+            line-height: 6.4vw;
+            text-align: center;
+            color: #fff;
+        }
+    }
+
+    .main {
+        flex: 1;
+        overflow-y: auto;
+        padding: 4.8vw 4.8vw 16vw 4.8vw;
+        box-sizing: border-box;
+
+        .info {
+            gap: 4.8vw;
+            display: flex;
+
+            .left {
+                img {
+                    border-radius: 1.2vw;
+                    height: 19.2vw;
+                    width: 19.2vw;
+                }
+            }
+
+            .right {
+                flex: 1;
+
+                p {
+                    margin-top: 2.4vw;
+                    font-weight: 700;
+                    font-size: 4.8vw;
+                    color: var(--name-color);
+                    line-height: 6.4vw;
+                }
+            }
+        }
+
+        .desc {
+            color: var(--name-color);
+            font-size: 3.6vw;
+            line-height: 5.6vw;
+            margin-top: 3.2vw;
+        }
+
+        .imgs {
+            display: flex;
+            gap: 3.2vw;
+            display: flex;
+            margin-top: 4.8vw;
+            overflow-x: auto;
+
+            img,
+            video {
+                height: auto;
+                width: 60vw;
+                min-width: 60vw;
+                border-radius: 1.2vw;
+                --tw-bg-opacity: 1;
+                background-color: #d1d5db;
+                -o-object-fit: cover;
+                object-fit: cover;
+            }
+        }
+
+        .bnt {
+            position: fixed;
+            bottom: 6.4vw;
+            left: 0;
+            right: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            a {
+                padding-top: 3.2vw;
+                padding-bottom: 3.2vw;
+                justify-content: center;
+                align-items: center;
+                width: 100%;
+
+                button {
+                    font-size: 4vw;
+                    line-height: 5.6vw;
+                    font-weight: 700;
+                    color: #fff;
+                    background-color: #ff35b5;
+                    border-radius: 1999.8vw;
+                    gap: 1.6vw;
+                    justify-content: center;
+                    align-items: center;
+                    width: 80%;
+                    display: flex;
+                    border: none;
+                    margin: auto;
+                    padding-top: 2vw;
+                    padding-bottom: 2vw;
+
+                    span {
+                        font-size: 4.8vw;
+                        line-height: 6.4vw;
+                        display: inline-block;
+                        width: 1em;
+                        height: 1em;
+                        mask-repeat: no-repeat;
+                        mask-image: url('@/assets/images/d.svg');
+                        mask-size: 100% 100%;
+                        background-color: #fff;
+
+                    }
+                }
+            }
+        }
+    }
+}
+
+.customize-mask {
+    .adm-image-viewer-image-wrapper img {
+        width: 91.666667%;
+    }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "tabs": "推荐",
+    "list": [
+      {
+        "title": "官方推荐",
+        "titleEn": "Recommend",
+        "children": [
+          {
+            "url": "",
+            "label": "豆包图片"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tabs": "推荐",
+    "list": [
+      {
+        "title": "官方推荐",
+        "titleEn": "Recommend",
+        "children": [
+          {
+            "url": "",
+            "label": "豆包图片"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tabs": "推荐",
+    "list": [
+      {
+        "title": "官方推荐",
+        "titleEn": "Recommend",
+        "children": [
+          {
+            "url": "",
+            "label": "豆包图片"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tabs": "推荐",
+    "list": [
+      {
+        "title": "官方推荐",
+        "titleEn": "Recommend",
+        "children": [
+          {
+            "url": "",
+            "label": "豆包图片"
+          }
+        ]
+      }
+    ]
+  }
+]
